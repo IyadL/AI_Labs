@@ -1,4 +1,4 @@
-# TP1 — Modèles de langage, agents et prompting avec LangChain et Hugging Face
+# TP — Modèles de langage, agents et prompting avec LangChain et Hugging Face
 
 ## Introduction générale
 
